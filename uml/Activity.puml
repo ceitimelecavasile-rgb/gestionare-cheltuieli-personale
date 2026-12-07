@@ -1,0 +1,13 @@
+@startuml
+start
+:Deschide modulul Rapoarte;
+:Selectează luna;
+:Filtrează tranzacțiile;
+if (Există tranzacții?) then (Da)
+:Calculează totalul și sumele pe categorii;
+:Afișează raportul lunar;
+else (Nu)
+:Afișează mesajul «Nu există tranzacții»;
+endif
+stop
+@enduml
