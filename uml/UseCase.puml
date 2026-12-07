@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor Utilizator as U
+rectangle "Gestionarea cheltuielilor personale" {
+usecase "Adăugare tranzacție" as A
+usecase "Ștergere tranzacție" as S
+usecase "Vizualizare tranzacții" as V
+usecase "Generare raport lunar" as R
+}
+U -- A
+U -- S
+U -- V
+U -- R
+@enduml
